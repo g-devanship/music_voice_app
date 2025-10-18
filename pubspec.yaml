@@ -1,0 +1,31 @@
+name: music_voice_app
+description: A new Flutter project.
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+    # Assets should be listed under the `flutter:` section
+
+  #just_audio: ^0.9.35
+
+  # Add other non-Firebase packages as needed
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/v1.jpg
+    - assets/v2.jpeg
+    - assets/v1.mp3
+    - assets/v2.mp3
+
